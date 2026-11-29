@@ -3,7 +3,7 @@
   "season": 2026,
   "source_url": "https://api.jolpi.ca/ergast/f1/2026/driverStandings.json",
   "official_url": "https://www.formula1.com/en/racing/2026",
-  "retrieved_at": "2026-11-23T23:01:12.579008+00:00",
+  "retrieved_at": "2026-11-29T19:32:14.986395+00:00",
   "data": {
     "headers": [
       "Position",
@@ -14,47 +14,47 @@
       [
         "1",
         "Andrea Kimi Antonelli",
-        "402"
+        "427"
       ],
       [
         "2",
         "Max Verstappen",
-        "304"
+        "316"
       ],
       [
         "3",
-        "Lewis Hamilton",
-        "267"
+        "George Russell",
+        "282"
       ],
       [
         "4",
-        "George Russell",
-        "264"
+        "Lewis Hamilton",
+        "275"
       ],
       [
         "5",
         "Lando Norris",
-        "264"
+        "274"
       ],
       [
         "6",
         "Charles Leclerc",
-        "250"
+        "256"
       ],
       [
         "7",
         "Oscar Piastri",
-        "167"
+        "182"
       ],
       [
         "8",
         "Isack Hadjar",
-        "122"
+        "126"
       ],
       [
         "9",
         "Liam Lawson",
-        "89"
+        "91"
       ],
       [
         "10",
@@ -79,7 +79,7 @@
       [
         "14",
         "Gabriel Bortoleto",
-        "14"
+        "15"
       ],
       [
         "15",
