@@ -7,3 +7,9 @@
 - Metricool: only allsportsway007 TikTok connected; no Apex-branded account confirmed. No post sent; avoid duplicating racing video pipeline.
 - Analytics: no verified site traffic, acquisition or affiliate conversion data available in this run. No metrics claimed.
 - Next: verify deployment, inspect analytics access, build relevant original promotional media and identify permission-based community partnerships. No outreach or paid commitments made.
+
+## 2026-12-02
+- Live homepage verified HTTP 200 using fresh fetch. Published original interactive 12-item race-day packing checklist on dev then main: https://apexracingworld.com/race-day-checklist.html (main 540f3a0fb550144d78cd07afdca80add59459329). Fresh live fetch returned HTTP 200 with expected title and checklist content.
+- Added checklist to sitemap and linked from homepage footer and race-weekend guide; verified repository round trips. Main commits 2adabe5eeeefcd65ea2f33ede36d88a623d12a9f, 4483467c2a6d81bdb75656b0fcb2f3755b17ff32, 4e693d0e7ed60a78811b44aed2a1599424a8329d. Replaced six unresolved dev footer page links with five existing homepage section anchors, also added valid navigation to main. No racing data modified.
+- Metricool still exposes only allsportsway007 TikTok, not a dedicated Apex account or website analytics connection. No post published; no traffic, indexing or affiliate revenue metrics claimed. Existing GTM container found in main homepage source; analytics property access not established.
+- Next: verify sitemap and homepage link deployment; investigate search performance and permission-based partnerships. No outreach or paid commitments made.
