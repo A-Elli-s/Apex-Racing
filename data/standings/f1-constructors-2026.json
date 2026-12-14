@@ -3,7 +3,7 @@
   "season": 2026,
   "source_url": "https://api.jolpi.ca/ergast/f1/2026/constructorStandings.json",
   "official_url": "https://www.formula1.com/en/racing/2026",
-  "retrieved_at": "2026-11-29T19:32:14.986395+00:00",
+  "retrieved_at": "2026-12-14T02:38:54.074222+00:00",
   "data": {
     "headers": [
       "Position",
@@ -14,22 +14,22 @@
       [
         "1",
         "Mercedes",
-        "709"
+        "736"
       ],
       [
         "2",
         "Ferrari",
-        "531"
+        "545"
       ],
       [
         "3",
         "Red Bull",
-        "456"
+        "485"
       ],
       [
         "4",
         "McLaren",
-        "456"
+        "484"
       ],
       [
         "5",
@@ -39,12 +39,12 @@
       [
         "6",
         "Alpine F1 Team",
-        "87"
+        "89"
       ],
       [
         "7",
         "Haas F1 Team",
-        "31"
+        "32"
       ],
       [
         "8",
