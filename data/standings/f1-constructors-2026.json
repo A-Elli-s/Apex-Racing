@@ -3,7 +3,7 @@
   "season": 2026,
   "source_url": "https://api.jolpi.ca/ergast/f1/2026/constructorStandings.json",
   "official_url": "https://www.formula1.com/en/racing/2026",
-  "retrieved_at": "2026-12-14T02:38:54.074222+00:00",
+  "retrieved_at": "2026-12-20T16:18:09.030053+00:00",
   "data": {
     "headers": [
       "Position",

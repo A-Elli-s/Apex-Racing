@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:39:27.692069+00:00",
+  "generated_at": "2026-12-20T16:18:47.042792+00:00",
   "season": 2026,
   "method": "structural validation; independent cross-source verification pending",
   "summary": {
@@ -17,7 +17,7 @@
       "competitors": 25,
       "leader_points": 442.0,
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/driverStandings.json",
-      "retrieved_at": "2026-12-14T02:38:54.074222+00:00"
+      "retrieved_at": "2026-12-20T16:18:09.030053+00:00"
     },
     "F2": {
       "status": "single_source_unverified",
@@ -47,7 +47,7 @@
       "competitors": 33,
       "leader_points": 631.0,
       "source_url": "https://www.indycar.com/standings/2026",
-      "retrieved_at": "2026-12-14T02:38:55.656018+00:00"
+      "retrieved_at": "2026-12-20T16:18:09.289971+00:00"
     },
     "NASCAR Cup": {
       "status": "single_source_unverified",
